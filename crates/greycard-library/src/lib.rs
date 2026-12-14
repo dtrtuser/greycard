@@ -917,6 +917,7 @@ impl FileMosaic {
         match mosaic {
             Some(FileMosaic::Mosaic(Mosaic::Bayer)) => "bayer",
             Some(FileMosaic::Mosaic(Mosaic::XTrans)) => "xtrans",
+            Some(FileMosaic::Mosaic(Mosaic::OtherRgb)) => "other-rgb",
             Some(FileMosaic::Mosaic(Mosaic::Other)) => "other",
             Some(FileMosaic::NotMosaic) => "none",
             None => "unknown",
@@ -930,6 +931,7 @@ impl FileMosaic {
         match text {
             "bayer" => Some(FileMosaic::Mosaic(Mosaic::Bayer)),
             "xtrans" => Some(FileMosaic::Mosaic(Mosaic::XTrans)),
+            "other-rgb" => Some(FileMosaic::Mosaic(Mosaic::OtherRgb)),
             "other" => Some(FileMosaic::Mosaic(Mosaic::Other)),
             "none" => Some(FileMosaic::NotMosaic),
             _ => None,
